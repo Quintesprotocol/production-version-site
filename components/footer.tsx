@@ -94,11 +94,9 @@ export function Footer() {
                             Email
                         </Link>
                         <Link
-                            href="https://paragraph.xyz/@quintes"
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            href="/articles"
                             className="font-mono text-sm text-foreground/60 hover:text-foreground transition-colors flex items-center gap-2"
-                            title="Paragraph Blog"
+                            title="Articles"
                         >
                             <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
                                 <path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m0 2v14h10V5H7m2 2h6v2H9V7m0 4h6v2H9v-2m0 4h4v2H9v-2z" />
