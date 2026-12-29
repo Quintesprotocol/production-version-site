@@ -176,7 +176,7 @@ export function ArticlesGrid({ articles, showViewAll = true }: { articles: Artic
 
                 {articles.length === 0 && (
                     <p className="text-center font-mono text-sm text-foreground/50">
-                        Articles are loading. Please check back shortly.
+                        New articles are on the way. Please check back soon.
                     </p>
                 )}
 

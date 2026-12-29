@@ -11,9 +11,10 @@ function toCards(articles: Awaited<ReturnType<typeof getArticles>>): ArticleCard
     }));
 }
 
-/** Homepage block: the six most recent articles. */
+/** Homepage block: the six most recent approved articles, hidden when there are none. */
 export async function ArticlesSection() {
     const articles = await getArticles();
+    if (articles.length === 0) return null;
     return <ArticlesGrid articles={toCards(articles.slice(0, 6))} />;
 }
 

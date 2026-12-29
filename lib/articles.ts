@@ -4,6 +4,10 @@
  * instead of sending visitors to Paragraph. New Paragraph posts show up
  * automatically after the revalidation window.
  */
+import { APPROVED_ARTICLE_SLUGS } from "./approved-articles";
+
+const APPROVED = new Set(APPROVED_ARTICLE_SLUGS);
+
 const FEED_URL = "https://api.paragraph.xyz/blogs/rss/@quintes";
 export const ARTICLES_REVALIDATE_SECONDS = 3600;
 
@@ -57,8 +61,10 @@ function sanitize(html: string): string {
     .replace(/<a([^>]*?)href="https?:\/\/(?:www\.)?quintes\.org\/?([^"]*)"([^>]*)>/gi, (_m, a, path, b) =>
       `<a${a.replace(/\starget="[^"]*"/, "")}href="/${path}"${b.replace(/\starget="[^"]*"/, "")}>`,
     )
-    // Links between Quintes posts on Paragraph point to the on-site article instead.
-    .replace(/https?:\/\/paragraph\.(?:xyz|com)\/@quintes\/([a-z0-9-]+)/gi, "/articles/$1");
+    // Links to other approved Quintes posts point to the on-site article instead.
+    .replace(/https?:\/\/paragraph\.(?:xyz|com)\/@quintes\/([a-z0-9-]+)/gi, (url, slug) =>
+      APPROVED.has(slug.toLowerCase()) ? `/articles/${slug}` : url,
+    );
 }
 
 function parseFeed(xml: string): Article[] {
@@ -68,7 +74,7 @@ function parseFeed(xml: string): Article[] {
       const link = tag(item, "link");
       const slug = link.split("/").filter(Boolean).pop() ?? "";
       const html = tag(item, "content:encoded");
-      if (!slug || !html) return null;
+      if (!slug || !html || !APPROVED.has(slug)) return null;
       const pub = new Date(tag(item, "pubDate"));
       const enclosure = item.match(/<enclosure[^>]*\burl="([^"]+)"/)?.[1];
       const firstImg = html.match(/<img[^>]*\bsrc="([^"]+)"/)?.[1];
