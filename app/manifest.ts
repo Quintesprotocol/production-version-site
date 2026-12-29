@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Quintes Protocol',
     short_name: 'Quintes',
-    description: 'Shariah-compliant DeFi yield protocol — 33% APY target, 200% overcollateralized on Arbitrum.',
+    description: 'Shariah-structured collateral infrastructure on Arbitrum, with a minimum 200% collateral ratio.',
     start_url: '/',
     display: 'standalone',
     background_color: '#000000',

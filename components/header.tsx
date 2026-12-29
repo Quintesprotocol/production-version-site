@@ -11,7 +11,7 @@ const navItems = [
   { label: "About", href: "#about" },
   { label: "Assets", href: "#assets" },
   { label: "FAQ", href: "#faq" },
-  { label: "Whitelist", href: "#whitelist" },
+  { label: "Waitlist", href: "#whitelist" },
 ];
 
 export const Header = () => {

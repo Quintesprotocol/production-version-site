@@ -7,7 +7,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Articles",
   description:
-    "Research, announcements, and deep dives from the Quintes team on Shariah-compliant, asset-backed DeFi yield.",
+    "Research, announcements, and deep dives from the Quintes team on Shariah-structured, overcollateralized DeFi infrastructure.",
   alternates: { canonical: "https://quintes.org/articles" },
 };
 

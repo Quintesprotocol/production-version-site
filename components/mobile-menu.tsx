@@ -17,7 +17,7 @@ export const MobileMenu = ({ className }: MobileMenuProps) => {
     { name: "About", href: "#about" },
     { name: "Assets", href: "#assets" },
     { name: "FAQ", href: "#faq" },
-    { name: "Whitelist", href: "#whitelist" },
+    { name: "Waitlist", href: "#whitelist" },
   ];
 
   const handleLinkClick = () => {

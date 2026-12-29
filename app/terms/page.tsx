@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { PageShell, Section } from '@/components/page-shell'
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Quintes Protocol',
+  title: 'Terms of Service',
   description: 'Terms and conditions for using the Quintes Protocol website and services.',
   alternates: { canonical: 'https://quintes.org/terms' },
 }
@@ -11,7 +11,7 @@ export default function TermsPage() {
   return (
     <PageShell
       title="Terms of Service"
-      subtitle="Last updated: May 2025"
+      subtitle="Last updated: December 2026"
     >
       <Section title="Acceptance">
         <p>
@@ -21,25 +21,25 @@ export default function TermsPage() {
 
       <Section title="Nature of the Site">
         <p>
-          This website is an informational landing page for the Quintes Protocol project. It does not constitute the protocol itself. No financial transactions, token purchases, or yield-generating activities occur through this website.
+          This website is an informational landing page for the Quintes Protocol project. It does not constitute the protocol itself. No financial transactions or token purchases occur through this website.
         </p>
         <p>
-          The whitelist form collects email addresses for the purpose of notifying interested users when the protocol launches. Joining the whitelist does not guarantee access, allocation, or returns of any kind.
+          The waitlist form collects email addresses to send product updates and notify interested users when the protocol launches. Joining the waitlist does not reserve tokens, an allocation or access of any kind.
         </p>
       </Section>
 
       <Section title="Not Financial Advice">
         <p>
-          All content on this website — including yield projections, APY targets, performance comparisons, and protocol descriptions — is provided for informational purposes only. Nothing on this site constitutes financial advice, investment advice, or a solicitation to buy, sell, or hold any digital asset.
+          All content on this website, including protocol descriptions and design parameters, is provided for informational purposes only. Nothing on this site constitutes financial advice, investment advice, or a solicitation to buy, sell, or hold any digital asset.
         </p>
         <p>
-          The 33% APY figure is a <strong>target</strong>, not a guarantee. Past projections or simulated results do not guarantee future performance. Crypto assets are highly volatile. You may lose some or all of your capital.
+          The Quintes Index is a governance-set parameter, <strong>not a return</strong>, and governance can change it. Simulated results do not predict future outcomes. Crypto assets are highly volatile. You may lose some or all of your capital.
         </p>
       </Section>
 
       <Section title="Eligibility">
         <p>
-          Use of this website is prohibited in jurisdictions where DeFi protocols, crypto assets, or related activities are restricted or prohibited by law. It is your responsibility to ensure that your use of this site complies with the laws of your jurisdiction.
+          Use of this website is prohibited in jurisdictions where DeFi protocols, crypto assets, or related activities are restricted or prohibited by law. It is your responsibility to ensure that your use of this site complies with the laws of your jurisdiction. See the <a href="/legal" className="text-primary hover:text-primary/80 transition-colors">Legal Disclaimer</a> for the offering notice.
         </p>
       </Section>
 

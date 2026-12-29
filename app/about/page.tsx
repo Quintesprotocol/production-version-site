@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { PageShell, Section } from '@/components/page-shell'
 
 export const metadata: Metadata = {
-  title: 'About Quintes Protocol | Shariah-Compliant DeFi Yield',
-  description: 'Learn how Quintes Protocol delivers 33% APY through 200% overcollateralized, Shariah-compliant DeFi strategies on Arbitrum. Built by experts from Binance, Morgan Stanley, King\'s College London.',
+  title: 'About',
+  description: 'How Quintes Protocol works: minting QNT against BTC, ETH and stablecoin collateral on Arbitrum, with a minimum 200% collateral ratio and mechanisms reviewed against Shariah principles.',
   alternates: { canonical: 'https://quintes.org/about' },
 }
 
@@ -11,76 +11,76 @@ export default function AboutPage() {
   return (
     <PageShell
       title="About Quintes"
-      subtitle="The quintessence of engineered, sustainable yield — built for a new generation of investors."
+      subtitle="Transparent, overcollateralized infrastructure for using crypto assets on-chain, structured to follow Shariah principles."
     >
       <Section title="Our Mission">
         <p>
-          Quintes Protocol addresses a significant gap in global finance: the absence of reliable, transparent, and halal-compliant yield instruments for crypto holders. In a market defined by volatility and opaque incentive structures, Quintes delivers a mathematically sound, overcollateralized alternative — engineered for consistency, not speculation.
+          Quintes Protocol addresses a gap in global finance: few on-chain tools let crypto holders use their assets as collateral under rules that are transparent, verifiable and structured to follow Shariah principles. In a market defined by volatility and opaque incentive structures, Quintes is built around overcollateralization and on-chain proof of collateral.
         </p>
         <p>
-          Our name derives from <em>quintessence</em> — the purest, most concentrated form of a substance. That is what we built: the purest form of capital efficiency and engineered financial stability on-chain.
+          Our name derives from <em>quintessence</em> — the purest, most concentrated form of a substance. That is what we set out to build: simple, verifiable collateral infrastructure on-chain.
         </p>
       </Section>
 
       <Section title="What is Quintes Protocol">
         <p>
-          Quintes is a next-generation DeFi protocol running on Arbitrum. Users deposit BTC, ETH, USDC, or USDT to mint <strong>QNT</strong> — a yield-bearing stable asset engineered to grow at a target rate of 33% APY.
+          Quintes is a DeFi protocol running on Arbitrum. Users lock BTC, ETH, USDC or USDT as collateral to mint <strong>QNT</strong>, a synthetic token whose protocol price follows the Quintes Index. The Index is a parameter set by QTS governance. It is not a return, and governance can change it.
         </p>
         <p>
-          Every dollar of QNT is backed by at least two dollars of collateral, enforced on-chain through <strong>Automated Proof of Collateral (APoC)</strong> — a proprietary mechanism that continuously verifies and rebalances collateral ratios without human intervention.
+          The protocol targets at least two dollars of collateral for every dollar of QNT, checked on-chain through <strong>Automated Proof of Collateral (APoC)</strong>, a mechanism that monitors collateral ratios and triggers partial liquidation when a vault falls below its threshold.
         </p>
         <p>
-          Yield is generated through sophisticated, market-neutral trading strategies — including high-frequency trading and arbitrage — designed to produce returns regardless of market direction, without relying on inflationary token emissions or unsustainable incentives.
+          Part of the protocol's excess collateral may be allocated to third-party strategy managers approved through governance, such as market-neutral and arbitrage strategies. These strategies can lose money. QNT's market price can differ from the Index, and collateral values move with the market.
         </p>
       </Section>
 
       <Section title="Shariah Compliance">
         <p>
-          Quintes is designed from the ground up for Muslim investors seeking halal exposure to crypto yield. Our strategies, investment policies, and mechanisms have been reviewed by qualified Shariah scholars to ensure full alignment with Islamic financial principles.
+          Quintes is designed for users who want their on-chain activity to follow Islamic financial principles. The protocol's mechanisms and collateral policies have been reviewed by Shariah scholars. Scholarly views may differ, and we encourage you to seek your own guidance.
         </p>
         <p>
-          Specifically, the protocol avoids:
+          Specifically, the protocol is structured to avoid:
         </p>
         <ul className="list-none space-y-2 pl-4 border-l border-primary/20">
           <li><span className="text-primary mr-2">—</span>Riba (interest) in any form</li>
           <li><span className="text-primary mr-2">—</span>Gharar (excessive uncertainty or speculation)</li>
           <li><span className="text-primary mr-2">—</span>Maysir (gambling-like mechanisms)</li>
-          <li><span className="text-primary mr-2">—</span>Investments in haram industries</li>
+          <li><span className="text-primary mr-2">—</span>Exposure to haram industries</li>
         </ul>
         <p>
-          This makes Quintes one of the first truly institutional-grade, Shariah-compliant DeFi yield protocols available to investors in Saudi Arabia, the UAE, Qatar, Kuwait, and across the MENA region.
+          Quintes is being built with users in Saudi Arabia, the UAE, Qatar, Kuwait and the wider MENA region in mind.
         </p>
       </Section>
 
       <Section title="How It Works">
         <div className="space-y-4">
           <div className="border-l-2 border-primary/40 pl-4">
-            <p className="text-foreground/90 mb-1">1. Deposit</p>
-            <p>Connect and deposit BTC, ETH, USDC, or USDT. Your assets are secured in overcollateralized vaults on Arbitrum.</p>
+            <p className="text-foreground/90 mb-1">1. Lock collateral</p>
+            <p>Connect a wallet and lock BTC, ETH, USDC or USDT in a vault on Arbitrum.</p>
           </div>
           <div className="border-l-2 border-primary/40 pl-4">
             <p className="text-foreground/90 mb-1">2. Mint QNT</p>
-            <p>Receive QNT — a yield-bearing stable asset pegged to your deposit value and designed to appreciate at the 33% APY target rate.</p>
+            <p>Mint QNT against your collateral, up to that asset's limit. QNT's protocol price follows the governance-set Quintes Index.</p>
           </div>
           <div className="border-l-2 border-primary/40 pl-4">
-            <p className="text-foreground/90 mb-1">3. Earn</p>
-            <p>Collateral is deployed into market-neutral strategies. Yield accrues automatically. Redeem QNT for your original asset plus returns at any time.</p>
+            <p className="text-foreground/90 mb-1">3. Repay or redeem</p>
+            <p>Repay QNT to unlock your collateral, or redeem QNT through the protocol at the current Index price, less fees. Redemption depends on protocol liquidity and can be paused under governance rules.</p>
           </div>
         </div>
       </Section>
 
       <Section title="Security Model">
         <p>
-          For every $1 of QNT in circulation, Quintes maintains a minimum of $2 in collateral — a 200% overcollateralization ratio. If collateral values decline, APoC triggers automated partial liquidation to restore the ratio. Reserve funds and a QTS treasury act as additional backstops.
+          The protocol targets a minimum of $2 in collateral for every $1 of QNT in circulation, a 200% collateral ratio. If collateral values decline, APoC triggers partial liquidation, and a reserve pool can cover some shortfalls. These mechanisms reduce risk but cannot remove it: sharp price moves, smart-contract bugs or thin liquidity can cause losses.
         </p>
         <p>
-          This model was validated after two years of intensive research, extensive market simulations, and review by independent research labs. It is fundamentally different from algorithmic stablecoins (such as Luna/UST) which relied on undercollateralized, circular token mechanics.
+          The model was developed over two years of research and market simulations. It differs from algorithmic designs such as Luna/UST, which were backed mainly by their own sister token: QNT is minted only against external collateral.
         </p>
       </Section>
 
       <Section title="Team Background">
         <p>
-          Quintes was built by a global team of token engineers, data scientists, cryptoeconomic researchers, and financial veterans with backgrounds at:
+          Quintes is built by a team of token engineers, data scientists, cryptoeconomic researchers and finance professionals. Team members previously worked or studied at the organizations below. These organizations are not affiliated with or endorsing Quintes.
         </p>
         <ul className="list-none space-y-2 pl-4 border-l border-primary/20">
           <li><span className="text-primary mr-2">—</span>Binance — exchange infrastructure and market-making</li>
@@ -95,10 +95,10 @@ export default function AboutPage() {
 
       <Section title="Technology">
         <p>
-          Quintes is deployed on <strong>Arbitrum One</strong>, Ethereum's leading Layer-2 network, offering fast settlement, low transaction costs, and full EVM compatibility. The protocol's smart contracts implement the patented APoC mechanism and are designed for auditability and transparency.
+          Quintes is deployed on <strong>Arbitrum One</strong>, Ethereum's leading Layer-2 network, offering fast settlement, low transaction costs, and full EVM compatibility. The protocol's smart contracts implement the APoC mechanism and are designed for auditability and transparency.
         </p>
         <p>
-          Off-chain infrastructure executes market-neutral strategies through institutional-grade execution venues, with on-chain proof of collateral updated continuously.
+          Any off-chain strategies are run by governance-approved managers, while proof of collateral is published on-chain.
         </p>
       </Section>
 

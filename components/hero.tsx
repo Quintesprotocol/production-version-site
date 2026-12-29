@@ -27,14 +27,14 @@ export function Hero() {
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center h-full justify-end pb-28 sm:pb-16 text-center">
-        <Pill className={`mb-6 sm:mb-8 ${isDark ? "!text-white/50 !border-white/20" : "!text-black/50 !border-black/20"}`}>APY TARGET: 33%</Pill>
+        <Pill className={`mb-6 sm:mb-8 ${isDark ? "!text-white/50 !border-white/20" : "!text-black/50 !border-black/20"}`}>BUILT ON ARBITRUM</Pill>
         <h1 className={`text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-sentient px-4 leading-tight transition-colors duration-700 ${isDark ? "text-white" : "text-black"}`}>
-          Institutional Grade <br />
-          <i className="font-light">Yield</i>
+          Shariah-Structured <br />
+          <i className="font-light">Collateral</i>
         </h1>
         <p className={`font-mono text-[15px] sm:text-base text-balance mt-6 sm:mt-8 max-w-[500px] mx-auto px-6 transition-colors duration-700 ${isDark ? "text-white/60" : "text-black/75"}`}>
-          Scale your Bitcoin and Stablecoins with a mathematically engineered 33% APY target.
-          Backed by Automated Proof of Collateral.
+          Lock Bitcoin, Ethereum or stablecoins as collateral and mint QNT.
+          Collateral levels are checked on-chain by Automated Proof of Collateral.
         </p>
 
         <Link className="max-sm:hidden" href="https://quintes.gitbook.io/quintes" target="_blank">

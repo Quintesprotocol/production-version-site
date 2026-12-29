@@ -20,7 +20,7 @@ export default function PrivacyPage() {
       </Section>
 
       <Section title="Data We Collect">
-        <p><strong className="text-foreground/90">Whitelist registration:</strong> If you submit your email address to join the early access whitelist, we store that email in our secure database (Supabase) to notify you at launch. We do not share, sell, or use it for marketing without your consent.</p>
+        <p><strong className="text-foreground/90">Waitlist registration:</strong> If you submit your email address to join the early access waitlist, we store that email in our secure database (Supabase) to notify you at launch. We do not share, sell, or use it for marketing without your consent.</p>
         <p><strong className="text-foreground/90">Analytics:</strong> We use Vercel Analytics to collect anonymous, aggregated usage data (page views, country, device type). No personally identifiable information is collected or linked to individual users.</p>
         <p><strong className="text-foreground/90">Server logs:</strong> Our hosting infrastructure may log IP addresses and request metadata for security and debugging purposes. These logs are not used for profiling and are retained for a maximum of 30 days.</p>
       </Section>
@@ -34,14 +34,14 @@ export default function PrivacyPage() {
       <Section title="Third-Party Services">
         <ul className="list-none space-y-2 pl-4 border-l border-primary/20">
           <li><span className="text-primary mr-2">—</span><strong className="text-foreground/90">Vercel</strong> — Hosting and analytics. Privacy policy: vercel.com/legal/privacy-policy</li>
-          <li><span className="text-primary mr-2">—</span><strong className="text-foreground/90">Supabase</strong> — Email storage for whitelist. Privacy policy: supabase.com/privacy</li>
+          <li><span className="text-primary mr-2">—</span><strong className="text-foreground/90">Supabase</strong> — Email storage for the waitlist. Privacy policy: supabase.com/privacy</li>
           <li><span className="text-primary mr-2">—</span><strong className="text-foreground/90">Cloudflare R2</strong> — Asset delivery (images, fonts). Privacy policy: cloudflare.com/privacypolicy</li>
         </ul>
       </Section>
 
       <Section title="Your Rights">
         <p>
-          You may request access to, correction of, or deletion of any personal data we hold about you (specifically, your whitelist email) by contacting us at{' '}
+          You may request access to, correction of, or deletion of any personal data we hold about you (specifically, your waitlist email) by contacting us at{' '}
           <a href="mailto:Rand@quintes.org" className="text-primary hover:text-primary/80 transition-colors">
             Rand@quintes.org
           </a>. We will respond within 30 days.
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
       </Section>
 
       <Section title="Data Retention">
-        <p>Whitelist email addresses are retained until launch or until you request deletion. Anonymous analytics data is retained in aggregated form indefinitely.</p>
+        <p>Waitlist email addresses are retained until launch or until you request deletion. Anonymous analytics data is retained in aggregated form indefinitely.</p>
       </Section>
 
       <Section title="Contact">

@@ -72,6 +72,7 @@ export function Footer() {
                             <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
                                 <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.045 4.126H5.078z" />
                             </svg>
+                            X
                         </Link>
                         <Link
                             href="https://quintes.gitbook.io/quintes"
@@ -112,6 +113,12 @@ export function Footer() {
                         <Link href="/terms" className="font-mono text-xs text-foreground/40 hover:text-foreground/70 transition-colors">Terms of Service</Link>
                         <Link href="/legal" className="font-mono text-xs text-foreground/40 hover:text-foreground/70 transition-colors">Legal Disclaimer</Link>
                     </div>
+
+                    <p className="font-mono text-[11px] leading-relaxed text-foreground/35 text-center max-w-3xl mx-auto">
+                        Information only. Not an offer to sell or a solicitation to buy any security or token. Any offering of QTS is made only
+                        through Republic: in the U.S. to verified accredited investors under Reg D Rule 506(c), and outside the U.S. under Reg S.
+                        QNT is not offered to U.S. persons. <Link href="/legal" className="underline hover:text-foreground/60 transition-colors">Full notice</Link>.
+                    </p>
                 </div>
             </div>
         </footer>

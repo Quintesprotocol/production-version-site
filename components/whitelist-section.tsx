@@ -42,7 +42,7 @@ export function WhitelistSection() {
             }
 
             setSubmitted(true);
-            toast.success("Joined Whitelist", { description: "We'll be in touch soon!" });
+            toast.success("You're on the waitlist", { description: "We'll be in touch soon!" });
         } catch (error) {
             logger.error("Whitelist Registration Error:", error);
             toast.error("Something went wrong. Please try again.");
@@ -65,11 +65,11 @@ export function WhitelistSection() {
                 <Pill className="mb-6">EARLY ACCESS</Pill>
 
                 <h2 className="text-3xl md:text-4xl lg:text-5xl font-sentient mb-6">
-                    Join the <i className="font-light">Whitelist</i>
+                    Join the <i className="font-light">Waitlist</i>
                 </h2>
 
                 <p className="font-mono text-foreground/60 mb-12">
-                    Be among the first to access Quintes Protocol and start earning sustainable yields.
+                    Join the waitlist for product updates. Joining does not reserve tokens or any allocation.
                 </p>
 
                 <div className="max-w-lg mx-auto">

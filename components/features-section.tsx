@@ -3,19 +3,19 @@ import { Pill } from "./pill";
 const features = [
     {
         title: "Overcollateralized",
-        description: "For every $1 of QNT, we maintain at least $2 of collateral. Automated Proof of Collateral (APoC) ensures maximum security.",
+        description: "The protocol targets at least $2 of collateral for every $1 of QNT. If a vault falls below its threshold, it is partly liquidated.",
     },
     {
-        title: "Shariah-Compliant",
-        description: "Strategies reviewed by Shariah scholars, avoiding interest (Riba) and excessive uncertainty (Gharar).",
+        title: "Shariah-Reviewed",
+        description: "Mechanisms reviewed by Shariah scholars against interest (Riba) and excessive uncertainty (Gharar). Scholarly views may differ.",
     },
     {
-        title: "Sustainable 33% APY",
-        description: "Market-neutral hedging strategies generate sustainable yields without exposure to market volatility.",
+        title: "Governance-Set Index",
+        description: "QNT's protocol price follows the Quintes Index, a parameter set by QTS governance. It is not a return and can change.",
     },
     {
-        title: "Multi-Asset Support",
-        description: "Deposit BTC, ETH, USDC, or USDT to mint QNT — our yield-bearing stable asset.",
+        title: "Multiple Collateral Types",
+        description: "Lock BTC, ETH, USDC or USDT as collateral to mint QNT.",
     },
 ];
 
@@ -33,7 +33,7 @@ export function FeaturesSection() {
                     </h2>
                     <p className="font-mono text-foreground/70 max-w-2xl mx-auto">
                         Next-generation financial infrastructure built to solve the core failures
-                        of DeFi and traditional finance: volatility, unsound incentives, and inaccessible yield.
+                        of DeFi and traditional finance: volatility, unsound incentives, and opaque collateral.
                     </p>
                 </div>
 
