@@ -14,20 +14,20 @@ export function AssetsSection() {
             <div className="guide-lines" />
 
             <div className="container mx-auto max-w-4xl text-center relative z-10">
-                <Pill className="mb-6">DEPOSIT ASSETS</Pill>
+                <Pill className="mb-6">SUPPORTED COLLATERAL</Pill>
                 <h2 className="text-3xl md:text-4xl lg:text-5xl font-sentient mb-6">
-                    Your Crypto, <i className="font-light">Growing</i>
+                    Supported <i className="font-light">Collateral</i>
                 </h2>
                 <p className="font-mono text-foreground/60 max-w-xl mx-auto mb-16">
-                    Deposit your assets to mint QNT — our yield-bearing stable asset
-                    engineered for consistent value growth.
+                    Lock any of these assets as collateral to mint QNT, a synthetic
+                    token whose protocol price tracks the Quintes Index.
                 </p>
 
                 <div className="flex flex-wrap justify-center gap-4 mb-12">
                     {assets.map((asset) => (
                         <div
                             key={asset.symbol}
-                            className="group px-8 py-6 bg-background border border-border hover:border-primary/50 transition-all duration-300"
+                            className="group px-8 py-6 bg-background border border-primary/30 hover:border-primary/60 transition-all duration-300"
                             style={{
                                 clipPath: "polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px)"
                             }}
@@ -45,7 +45,7 @@ export function AssetsSection() {
                     }}
                 >
                     <span className="inline-block size-2 rounded-full bg-primary shadow-glow shadow-primary/50" />
-                    <span className="font-mono text-primary">EARN UP TO 33% APY</span>
+                    <span className="font-mono text-primary">MINIMUM 200% COLLATERAL RATIO</span>
                 </div>
             </div>
 

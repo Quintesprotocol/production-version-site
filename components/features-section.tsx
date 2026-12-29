@@ -3,19 +3,19 @@ import { Pill } from "./pill";
 const features = [
     {
         title: "Overcollateralized",
-        description: "For every $1 of QNT, we maintain at least $2 of collateral. Automated Proof of Collateral (APoC) ensures maximum security.",
+        description: "The protocol targets at least $2 of collateral for every $1 of QNT. If a vault falls below its threshold, it is partly liquidated.",
     },
     {
-        title: "Shariah-Compliant",
-        description: "Strategies reviewed by Shariah scholars, avoiding interest (Riba) and excessive uncertainty (Gharar).",
+        title: "Shariah-Reviewed",
+        description: "Mechanisms reviewed by Shariah scholars against interest (Riba) and excessive uncertainty (Gharar). Scholarly views may differ.",
     },
     {
-        title: "Sustainable 33% APY",
-        description: "Market-neutral hedging strategies generate sustainable yields without exposure to market volatility.",
+        title: "Governance-Set Index",
+        description: "QNT's protocol price follows the Quintes Index, a parameter set by QTS governance. It is not a return and can change.",
     },
     {
-        title: "Multi-Asset Support",
-        description: "Deposit BTC, ETH, USDC, or USDT to mint QNT — our yield-bearing stable asset.",
+        title: "Multiple Collateral Types",
+        description: "Lock BTC, ETH, USDC or USDT as collateral to mint QNT.",
     },
 ];
 
@@ -33,7 +33,7 @@ export function FeaturesSection() {
                     </h2>
                     <p className="font-mono text-foreground/70 max-w-2xl mx-auto">
                         Next-generation financial infrastructure built to solve the core failures
-                        of DeFi and traditional finance: volatility, unsound incentives, and inaccessible yield.
+                        of DeFi and traditional finance: volatility, unsound incentives, and opaque collateral.
                     </p>
                 </div>
 
@@ -41,16 +41,16 @@ export function FeaturesSection() {
                     {features.map((feature, i) => (
                         <div
                             key={i}
-                            className="group p-6 bg-background border border-border hover:border-primary/50 transition-all duration-300 relative"
+                            className="feature-card group p-6 bg-background border border-primary/30 hover:border-primary/60 transition-all duration-300 relative"
                             style={{
                                 clipPath: "polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px)"
                             }}
                         >
                             {/* Corner accents */}
-                            <span className="absolute top-1 left-1 w-4 h-px bg-border group-hover:bg-primary/50 transition-colors -rotate-45 origin-left" />
-                            <span className="absolute top-1 right-1 w-4 h-px bg-border group-hover:bg-primary/50 transition-colors rotate-45 origin-right" />
-                            <span className="absolute bottom-1 left-1 w-4 h-px bg-border group-hover:bg-primary/50 transition-colors rotate-45 origin-left" />
-                            <span className="absolute bottom-1 right-1 w-4 h-px bg-border group-hover:bg-primary/50 transition-colors -rotate-45 origin-right" />
+                            <span className="absolute top-1 left-1 w-4 h-px bg-primary/30 group-hover:bg-primary/60 transition-colors -rotate-45 origin-left" />
+                            <span className="absolute top-1 right-1 w-4 h-px bg-primary/30 group-hover:bg-primary/60 transition-colors rotate-45 origin-right" />
+                            <span className="absolute bottom-1 left-1 w-4 h-px bg-primary/30 group-hover:bg-primary/60 transition-colors rotate-45 origin-left" />
+                            <span className="absolute bottom-1 right-1 w-4 h-px bg-primary/30 group-hover:bg-primary/60 transition-colors -rotate-45 origin-right" />
 
                             <div className="flex items-start gap-4">
                                 <span className="inline-block size-2 rounded-full bg-primary mt-2 shadow-glow shadow-primary/50 shrink-0" />

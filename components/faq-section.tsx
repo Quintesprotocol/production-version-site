@@ -2,29 +2,8 @@
 
 import { useState } from "react";
 import { Pill } from "./pill";
+import { faqs } from "@/lib/faqs";
 
-const faqs = [
-    {
-        q: "How do I earn with Quintes using my BTC, ETH, or Stablecoins?",
-        a: "You securely deposit your assets to mint QNT, our innovative yield-bearing stable asset. Your deposited collateral is then partially deployed into sophisticated, Shariah-compliant trading strategies that generate real revenue. You benefit from QNT's engineered value growth and can earn additional QTS rewards for participating."
-    },
-    {
-        q: "What is QNT?",
-        a: "QNT is a yield-bearing, stable asset you mint against your deposited collateral. It's overcollateralized and engineered for consistent value growth through unique, patented cryptoeconomic mechanisms, supported by yields from deployed collateral. The goal is to provide a reliable way for your crypto holdings to grow steadily."
-    },
-    {
-        q: "Is my deposited collateral always safe?",
-        a: "Security is paramount. For every $1 of QNT, we maintain at least $2 of collateral. If collateral values drop, automated partial liquidation restores this ratio. Additionally, reserve funds and our QTS treasury act as backstops. This Automated Proof of Collateral (APoC) system is designed to ensure QNT is always fully backed and redeemable."
-    },
-    {
-        q: "How is Quintes Shariah-compliant?",
-        a: "Our trading strategies, investment policies, and mechanisms are reviewed by Shariah scholars to ensure they align with Islamic financial principles, avoiding interest (Riba) and excessive uncertainty (Gharar)."
-    },
-    {
-        q: "How is Quintes different from past yield protocols like Luna/UST?",
-        a: "The difference is fundamental. Quintes is built on full 200% over-collateralization with diverse assets like BTC, ETH, and stablecoins. Luna/UST was an undercollateralized, algorithmic model reliant on its sister token's price. Our system is designed for long-term stability and solvency, a lesson learned from the failures of past protocols."
-    },
-];
 
 export function FAQSection() {
     const [openIndex, setOpenIndex] = useState<number | null>(null);
