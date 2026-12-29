@@ -8,10 +8,11 @@ import { useEffect, useState } from "react";
 import { useTheme } from "next-themes";
 
 const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Assets", href: "#assets" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Waitlist", href: "#whitelist" },
+  { label: "About", href: "/#about" },
+  { label: "Assets", href: "/#assets" },
+  { label: "Tokenization", href: "/tokenization" },
+  { label: "FAQ", href: "/#faq" },
+  { label: "Waitlist", href: "/#whitelist" },
 ];
 
 export const Header = () => {

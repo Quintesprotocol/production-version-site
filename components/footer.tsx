@@ -109,6 +109,7 @@ export function Footer() {
 
                     <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 border-t border-border/40 pt-6">
                         <Link href="/about" className="font-mono text-xs text-foreground/40 hover:text-foreground/70 transition-colors">About</Link>
+                        <Link href="/tokenization" className="font-mono text-xs text-foreground/40 hover:text-foreground/70 transition-colors">Tokenization</Link>
                         <Link href="/privacy" className="font-mono text-xs text-foreground/40 hover:text-foreground/70 transition-colors">Privacy Policy</Link>
                         <Link href="/terms" className="font-mono text-xs text-foreground/40 hover:text-foreground/70 transition-colors">Terms of Service</Link>
                         <Link href="/legal" className="font-mono text-xs text-foreground/40 hover:text-foreground/70 transition-colors">Legal Disclaimer</Link>
